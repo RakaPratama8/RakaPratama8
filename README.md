@@ -62,13 +62,13 @@ class RakaPratama:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏥 cdss-sepsis</h3>
+      <h3>cdss-sepsis</h3>
       <p>Privacy-preserving sepsis prediction. Three hospital nodes train a shared GRU model with federated learning, so no raw patient data leaves a hospital.</p>
       <p><code>Python</code> · <code>Flower</code> · <code>FastAPI</code> · <code>Streamlit</code> · <code>Docker</code></p>
       <a href="https://github.com/RakaPratama8/cdss-sepsis">View repo →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🔍 find-your-paper</h3>
+      <h3>find-your-paper</h3>
       <p>Semantic academic search. Embeddings and pgvector rank papers by meaning, with Redis caching and OpenAlex ingestion.</p>
       <p><code>React</code> · <code>Node.js</code> · <code>FastAPI</code> · <code>pgvector</code> · <code>Redis</code></p>
       <a href="https://github.com/RakaPratama8/find-your-paper">View repo →</a>
@@ -76,13 +76,13 @@ class RakaPratama:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧭 system-design-learning</h3>
+      <h3>system-design-learning</h3>
       <p>Scroll-driven system design lessons. Diagrams animate as you read, with live trade-off simulations.</p>
       <p><code>TypeScript</code> · <code>Astro</code> · <code>MDX</code> · <code>Playwright</code></p>
       <a href="https://github.com/RakaPratama8/system-design-learning">View repo →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>⚡ neurocode-local-ai</h3>
+      <h3>neurocode-local-ai</h3>
       <p>Local, private AI code explainer. Runs an Ollama model behind a FastAPI backend, so code never leaves your machine.</p>
       <p><code>Python</code> · <code>FastAPI</code> · <code>Ollama</code> · <code>JavaScript</code></p>
       <a href="https://github.com/RakaPratama8/neurocode-local-ai">View repo →</a>
